@@ -1,1 +1,2 @@
-Welcome to the home wiki!
+### Price formula
+![hybridx-amm](images/hybridx-amm.jpg)
